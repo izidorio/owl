@@ -1,0 +1,22 @@
+node_modules
+build
+coverage
+
+.DS_STORE
+tmp
+refresh.sh
+
+# Docker
+.docker/*
+.docker/dbdata
+!.docker/entrypoint.sh
+!.docker/postgres/Dockerfile
+!.docker/postgres
+
+*.yaml
+*.zip
+
+.env.test
+.env
+
+

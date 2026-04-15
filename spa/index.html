@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt=BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.jpeg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Owl Track – Use a inteligência, seja Owl Track.</title>
+
+    <meta name="description" content="Use a inteligência, seja Owl Track">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Owl Track - Importador">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Owl Track - Importador">
+    <meta property="og:description" content="Use a inteligência, seja Owl Track">
+    <meta property="og:url" content="https://owltrack.com.br">
+    <meta property="og:image" content="https://owltrack.com.br/wp-content/uploads/2022/09/cropped-img10-1-1-e1663787467470-270x270.jpg">
+
+
+
+    <style>
+      .wrapper-loader {  background: #f6f9ff; border-radius: 3px; position: fixed; top: 0; left:0; right: 0; bottom: 0; display: flex; justify-content: center; align-items: center; }
+      :root{ --loader-width: 60px; --loader-height: 60px; --animation-duration: 2s; --loader-color-primary: #0d0d0d; --loader-color-secondary: #eee; --line-width: 3px; --loader-initial-scale: 0.1; }
+      .loader,.loader:before,.loader:after{ box-sizing: border-box; flex-grow: 0; flex-shrink: 0; }
+      .loader.rotating-plane { --perspective-value: calc(3 * var(--loader-width, 100px)); width: var(--loader-width, 100px); height: var(--loader-height, 100px); background: var(--loader-color-primary, #333); animation: rotateplane var(--animation-duration, 1s) infinite ease-in-out; }
+      @keyframes rotateplane { 0% { transform: perspective(var(--perspective-value)) rotateX(0deg) rotateY(0deg); } 50% { transform: perspective(var(--perspective-value)) rotateX(-180.1deg) rotateY(0deg); } 100% { transform: perspective(var(--perspective-value)) rotateX(-180deg) rotateY(-179.9deg); } }
+    </style>
+  </head>
+  <body>
+    <div class="wrapper-loader">
+      <div class="loader rotating-plane"></div>
+    </div>
+
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      remove = function () { document.querySelector(".wrapper-loader").remove(); };
+      window.onload = remove;
+  </script>
+  </body>
+</html>

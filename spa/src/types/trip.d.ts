@@ -1,0 +1,31 @@
+export interface Trip {
+  TripCode: string;
+  TripName: string;
+  TripInitialAreaIntegrationCode: string;
+  TripEndAreaIntegrationCode: string;
+  TripExpectedStartDate: string;
+  TripExpectedEndDate: string;
+  TripToleranceToAnticipateOpening: number;
+  TripToleranceToDelayOpening: number;
+  TripMaximumTime: number;
+  TripAppIntegrationCode: string;
+  TripEmployees: Array<string>;
+  TripIdColor: number;
+  ClientIntegrationCode: string;
+  ClientType: number;
+  ClientTradingName: string;
+  OrderNumber: string;
+  OrderDocument: string;
+  ServiceIntegrationCode: string;
+  ClientAddresIntegrationCode: string;
+  ClientAddresName: string;
+  ServiceAddressNumber: string;
+  ServiceAddressCountry: number;
+  ServiceAddressState: string;
+  ServiceAddressCity: string;
+  ServiceAddressDistrict: string;
+  ServiceAddress: string;
+  notes?: string;
+  status: "pending" | "failure" | "success";
+  organization_id: string;
+}
